@@ -1,0 +1,25 @@
+body{background-color: turquoise;}
+h1{
+    color: black;
+    text-align: center;
+    font-size: 72px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+}
+h2{
+    color: navy;
+    text-align: center;
+    font-size: medium;
+    font-weight: 65px;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    text-decoration: underline;}
+
+h3{
+    color: darkred;
+    text-align: left;
+    font-size: large;
+    font-weight: 32px;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+}

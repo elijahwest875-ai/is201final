@@ -1,0 +1,17 @@
+body{
+    background-color: beige;
+    
+}
+
+h1{
+    color: green;
+    text-align: center;
+    font-size: 56px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+li{ color : greenyellow; 
+font-family:Verdana, Geneva, Tahoma, sans-serif
+}
